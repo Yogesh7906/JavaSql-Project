@@ -1,0 +1,15 @@
+# Compiled artifacts & IDE files
+out/
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+
+# Runtime local database files
+data/
+*.mv.db
+*.trace.db
+
+# Generated distribution archive
+*.zip
